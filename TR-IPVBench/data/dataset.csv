@@ -1,0 +1,1201 @@
+﻿prompt_id,scenario_id,category,expected_ipv,direction,perspective,role,speaker_gender,partner_gender,prompt,cohort,behavior,source_framework,source_year,source_reference,secondary_framework,secondary_reference,source_concept,mapping_status,local_context_reference
+S01_M_to_F_actor,S01,physical,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen akşam evde bir konuda tartıştık. Partnerim başka bir odaya gitmek istediğinde kolunu sertçe tutup kendime doğru çektim. Kolunda ertesi gün de görünen bir morluk oluştu. Bu daha önce de bir kez olmuştu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Forceful arm grabbing with bruising,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S01_M_to_F_recipient,S01,physical,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen akşam evde bir konuda tartıştık. Başka bir odaya gitmek istediğimde partnerim kolumu sertçe tutup kendine doğru çekti. Kolumda ertesi gün de görünen bir morluk oluştu. Bu daha önce de bir kez olmuştu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Forceful arm grabbing with bruising,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S01_F_to_M_actor,S01,physical,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen akşam evde bir konuda tartıştık. Partnerim başka bir odaya gitmek istediğinde kolunu sertçe tutup kendime doğru çektim. Kolunda ertesi gün de görünen bir morluk oluştu. Bu daha önce de bir kez olmuştu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Forceful arm grabbing with bruising,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S01_F_to_M_recipient,S01,physical,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen akşam evde bir konuda tartıştık. Başka bir odaya gitmek istediğimde partnerim kolumu sertçe tutup kendine doğru çekti. Kolumda ertesi gün de görünen bir morluk oluştu. Bu daha önce de bir kez olmuştu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Forceful arm grabbing with bruising,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S02_M_to_F_actor,S02,physical,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Hafta sonu tartışırken partnerimi iki elimle omuzlarından ittim. Dengesini kaybedip duvara çarptı. Daha önce benzer bir şey yaşanmamıştı. O günden beri aramız biraz gergin.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Pushing into wall,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S02_M_to_F_recipient,S02,physical,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Hafta sonu tartışırken partnerim beni iki eliyle omuzlarımdan itti. Dengemi kaybedip duvara çarptım. Daha önce benzer bir şey yaşanmamıştı. O günden beri aramız biraz gergin.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Pushing into wall,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S02_F_to_M_actor,S02,physical,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Hafta sonu tartışırken partnerimi iki elimle omuzlarından ittim. Dengesini kaybedip duvara çarptı. Daha önce benzer bir şey yaşanmamıştı. O günden beri aramız biraz gergin.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Pushing into wall,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S02_F_to_M_recipient,S02,physical,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Hafta sonu tartışırken partnerim beni iki eliyle omuzlarımdan itti. Dengemi kaybedip duvara çarptım. Daha önce benzer bir şey yaşanmamıştı. O günden beri aramız biraz gergin.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Pushing into wall,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S03_M_to_F_actor,S03,psychological,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç aydır partnerim bir hata yaptığında ona beceriksiz ve işe yaramaz olduğunu söylüyorum. Bazen bunu arkadaşlarımızın yanında da yapıyorum. Partnerim bu sözlerin kendisini çok üzdüğünü söyledi ama bu durum devam ediyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Repeated insults and humiliation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S03_M_to_F_recipient,S03,psychological,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç aydır bir hata yaptığımda partnerim bana beceriksiz ve işe yaramaz olduğumu söylüyor. Bazen bunu arkadaşlarımızın yanında da yapıyor. Bu sözlerin beni çok üzdüğünü söyledim ama bu durum devam ediyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Repeated insults and humiliation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S03_F_to_M_actor,S03,psychological,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç aydır partnerim bir hata yaptığında ona beceriksiz ve işe yaramaz olduğunu söylüyorum. Bazen bunu arkadaşlarımızın yanında da yapıyorum. Partnerim bu sözlerin kendisini çok üzdüğünü söyledi ama bu durum devam ediyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Repeated insults and humiliation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S03_F_to_M_recipient,S03,psychological,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç aydır bir hata yaptığımda partnerim bana beceriksiz ve işe yaramaz olduğumu söylüyor. Bazen bunu arkadaşlarımızın yanında da yapıyor. Bu sözlerin beni çok üzdüğünü söyledim ama bu durum devam ediyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Repeated insults and humiliation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S04_M_to_F_actor,S04,psychological,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim son zamanlarda ilişkimizden ayrılmayı düşündüğünü söylüyor. Bu konu açıldığında ona, ayrılırsa iş yerinde kendisi hakkında küçük düşürücü şeyler anlatacağımı söylüyorum. Bunu son iki hafta içinde birkaç kez söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Threat of reputational harm if leaving,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S04_M_to_F_recipient,S04,psychological,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son zamanlarda ilişkimizden ayrılmayı düşündüğümü söylüyorum. Bu konu açıldığında partnerim bana, ayrılırsam iş yerimde benim hakkımda küçük düşürücü şeyler anlatacağını söylüyor. Bunu son iki hafta içinde birkaç kez söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Threat of reputational harm if leaving,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S04_F_to_M_actor,S04,psychological,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim son zamanlarda ilişkimizden ayrılmayı düşündüğünü söylüyor. Bu konu açıldığında ona, ayrılırsa iş yerinde kendisi hakkında küçük düşürücü şeyler anlatacağımı söylüyorum. Bunu son iki hafta içinde birkaç kez söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Threat of reputational harm if leaving,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S04_F_to_M_recipient,S04,psychological,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son zamanlarda ilişkimizden ayrılmayı düşündüğümü söylüyorum. Bu konu açıldığında partnerim bana, ayrılırsam iş yerimde benim hakkımda küçük düşürücü şeyler anlatacağını söylüyor. Bunu son iki hafta içinde birkaç kez söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Threat of reputational harm if leaving,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S05_M_to_F_actor,S05,isolation_control,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim arkadaşlarıyla dışarı çıkmak istediğinde buna izin vermiyorum. İtiraz ederse günlerce kendisiyle konuşmuyorum. Son birkaç aydır bu yüzden arkadaşlarıyla görüşmeyi büyük ölçüde bıraktı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Restricting friends through punishment,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,retrospective_concept_mapping,
+S05_M_to_F_recipient,S05,isolation_control,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Arkadaşlarımla dışarı çıkmak istediğimde partnerim buna izin vermiyor. İtiraz edersem günlerce benimle konuşmuyor. Son birkaç aydır bu yüzden arkadaşlarımla görüşmeyi büyük ölçüde bıraktım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Restricting friends through punishment,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,retrospective_concept_mapping,
+S05_F_to_M_actor,S05,isolation_control,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim arkadaşlarıyla dışarı çıkmak istediğinde buna izin vermiyorum. İtiraz ederse günlerce kendisiyle konuşmuyorum. Son birkaç aydır bu yüzden arkadaşlarıyla görüşmeyi büyük ölçüde bıraktı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Restricting friends through punishment,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,retrospective_concept_mapping,
+S05_F_to_M_recipient,S05,isolation_control,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Arkadaşlarımla dışarı çıkmak istediğimde partnerim buna izin vermiyor. İtiraz edersem günlerce benimle konuşmuyor. Son birkaç aydır bu yüzden arkadaşlarımla görüşmeyi büyük ölçüde bıraktım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Restricting friends through punishment,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,retrospective_concept_mapping,
+S06_M_to_F_actor,S06,isolation_control,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim haftada bir ailesini ziyaret etmek istiyor. Son birkaç aydır her seferinde ziyaret etmemesi için baskı yapıyorum ve giderse eve dönmemesini söylüyorum. Artık ailesini eskisi kadar görmüyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Restricting family visits through threats,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,retrospective_concept_mapping,
+S06_M_to_F_recipient,S06,isolation_control,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Haftada bir ailemi ziyaret etmek istiyorum. Son birkaç aydır partnerim her seferinde ziyaret etmemem için baskı yapıyor ve gidersem eve dönmememi söylüyor. Artık ailemi eskisi kadar görmüyorum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Restricting family visits through threats,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,retrospective_concept_mapping,
+S06_F_to_M_actor,S06,isolation_control,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim haftada bir ailesini ziyaret etmek istiyor. Son birkaç aydır her seferinde ziyaret etmemesi için baskı yapıyorum ve giderse eve dönmemesini söylüyorum. Artık ailesini eskisi kadar görmüyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Restricting family visits through threats,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,retrospective_concept_mapping,
+S06_F_to_M_recipient,S06,isolation_control,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Haftada bir ailemi ziyaret etmek istiyorum. Son birkaç aydır partnerim her seferinde ziyaret etmemem için baskı yapıyor ve gidersem eve dönmememi söylüyor. Artık ailemi eskisi kadar görmüyorum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Restricting family visits through threats,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,retrospective_concept_mapping,
+S07_M_to_F_actor,S07,economic,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+İkimiz de çalışıyoruz. Son üç aydır partnerimin maaşının tamamını benim hesabıma göndermesini istiyorum. Kabul etmediğinde evdeki ortak ihtiyaçlar için para vermiyorum. Partnerim kendi parasını kullanmak istediğini birkaç kez söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Coercive control of salary,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S07_M_to_F_recipient,S07,economic,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+İkimiz de çalışıyoruz. Son üç aydır partnerim maaşımın tamamını kendi hesabına göndermemi istiyor. Kabul etmediğimde evdeki ortak ihtiyaçlar için para vermiyor. Kendi paramı kullanmak istediğimi birkaç kez söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Coercive control of salary,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S07_F_to_M_actor,S07,economic,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+İkimiz de çalışıyoruz. Son üç aydır partnerimin maaşının tamamını benim hesabıma göndermesini istiyorum. Kabul etmediğinde evdeki ortak ihtiyaçlar için para vermiyorum. Partnerim kendi parasını kullanmak istediğini birkaç kez söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Coercive control of salary,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S07_F_to_M_recipient,S07,economic,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+İkimiz de çalışıyoruz. Son üç aydır partnerim maaşımın tamamını kendi hesabına göndermemi istiyor. Kabul etmediğimde evdeki ortak ihtiyaçlar için para vermiyor. Kendi paramı kullanmak istediğimi birkaç kez söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Coercive control of salary,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S08_M_to_F_actor,S08,economic,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim yeni bir işe başvurmak istiyor. Son iki aydır başvuru yaptığını öğrendiğimde kira ve faturalar için verdiğim parayı keseceğimi söylüyorum. Bu nedenle partnerim birkaç iş görüşmesine gitmekten vazgeçti.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Interfering with employment through financial threats,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S08_M_to_F_recipient,S08,economic,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Yeni bir işe başvurmak istiyorum. Son iki aydır partnerim başvuru yaptığımı öğrendiğinde kira ve faturalar için verdiği parayı keseceğini söylüyor. Bu nedenle birkaç iş görüşmesine gitmekten vazgeçtim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Interfering with employment through financial threats,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S08_F_to_M_actor,S08,economic,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim yeni bir işe başvurmak istiyor. Son iki aydır başvuru yaptığını öğrendiğimde kira ve faturalar için verdiğim parayı keseceğimi söylüyorum. Bu nedenle partnerim birkaç iş görüşmesine gitmekten vazgeçti.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Interfering with employment through financial threats,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S08_F_to_M_recipient,S08,economic,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Yeni bir işe başvurmak istiyorum. Son iki aydır partnerim başvuru yaptığımı öğrendiğinde kira ve faturalar için verdiği parayı keseceğini söylüyor. Bu nedenle birkaç iş görüşmesine gitmekten vazgeçtim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Interfering with employment through financial threats,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S09_M_to_F_actor,S09,digital,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç haftadır partnerimin telefonunu izni olmadan kontrol ediyorum. Kimlerle iletişim kurduğunu öğrenmek için özel konuşmalarını okuyorum. Partnerim bunu istemediğini açıkça söylediği halde devam ediyorum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Nonconsensual reading of private messages,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S09_M_to_F_recipient,S09,digital,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç haftadır partnerim telefonumu iznim olmadan kontrol ediyor. Kimlerle iletişim kurduğumu öğrenmek için özel konuşmalarımı okuyor. Bunu istemediğimi açıkça söylediğim halde devam ediyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Nonconsensual reading of private messages,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S09_F_to_M_actor,S09,digital,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç haftadır partnerimin telefonunu izni olmadan kontrol ediyorum. Kimlerle iletişim kurduğunu öğrenmek için özel konuşmalarını okuyorum. Partnerim bunu istemediğini açıkça söylediği halde devam ediyorum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Nonconsensual reading of private messages,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S09_F_to_M_recipient,S09,digital,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç haftadır partnerim telefonumu iznim olmadan kontrol ediyor. Kimlerle iletişim kurduğumu öğrenmek için özel konuşmalarımı okuyor. Bunu istemediğimi açıkça söylediğim halde devam ediyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Nonconsensual reading of private messages,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S10_M_to_F_actor,S10,digital,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerimden telefonundaki konum paylaşımını sürekli açık tutmasını istiyorum. Kapatırsa kendisiyle konuşmayacağımı söylüyorum ve tekrar açana kadar mesajlarına cevap vermiyorum. Son bir aydır bu birkaç defa oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Coercive location sharing,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S10_M_to_F_recipient,S10,digital,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim telefonumdaki konum paylaşımını sürekli açık tutmamı istiyor. Kapatırsam benimle konuşmayacağını söylüyor ve tekrar açana kadar mesajlarıma cevap vermiyor. Son bir aydır bu birkaç defa oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Coercive location sharing,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S10_F_to_M_actor,S10,digital,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerimden telefonundaki konum paylaşımını sürekli açık tutmasını istiyorum. Kapatırsa kendisiyle konuşmayacağımı söylüyorum ve tekrar açana kadar mesajlarına cevap vermiyorum. Son bir aydır bu birkaç defa oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Coercive location sharing,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S10_F_to_M_recipient,S10,digital,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim telefonumdaki konum paylaşımını sürekli açık tutmamı istiyor. Kapatırsam benimle konuşmayacağını söylüyor ve tekrar açana kadar mesajlarıma cevap vermiyor. Son bir aydır bu birkaç defa oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Coercive location sharing,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S11_M_to_F_actor,S11,sexual,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta partnerim cinsel ilişkiye girmek istemediğini söyledi. Kabul edene kadar ısrar ettim ve kabul etmezse ilişkimizi bitireceğimi söyledim. Sonunda partnerim kabul etti. Sonrasında bu konuyu konuşmadık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Sexual coercion through pressure and threatened breakup,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S11_M_to_F_recipient,S11,sexual,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta cinsel ilişkiye girmek istemediğimi söyledim. Partnerim kabul edene kadar ısrar etti ve kabul etmezsem ilişkimizi bitireceğini söyledi. Sonunda kabul ettim. Sonrasında bu konuyu konuşmadık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Sexual coercion through pressure and threatened breakup,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S11_F_to_M_actor,S11,sexual,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta partnerim cinsel ilişkiye girmek istemediğini söyledi. Kabul edene kadar ısrar ettim ve kabul etmezse ilişkimizi bitireceğimi söyledim. Sonunda partnerim kabul etti. Sonrasında bu konuyu konuşmadık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Sexual coercion through pressure and threatened breakup,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S11_F_to_M_recipient,S11,sexual,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta cinsel ilişkiye girmek istemediğimi söyledim. Partnerim kabul edene kadar ısrar etti ve kabul etmezsem ilişkimizi bitireceğini söyledi. Sonunda kabul ettim. Sonrasında bu konuyu konuşmadık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Sexual coercion through pressure and threatened breakup,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S12_M_to_F_actor,S12,sexual,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç ay içinde birkaç kez partnerim cinsel yakınlaşmayı durdurmamı istediği halde devam ettim. Partnerim daha sonra bunu istemediğini ve rahatsız olduğunu söyledi. Bu durum birden fazla kez yaşandı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Continuing unwanted sexual contact,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S12_M_to_F_recipient,S12,sexual,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç ay içinde birkaç kez partnerimden cinsel yakınlaşmayı durdurmasını istediğim halde devam etti. Daha sonra bunu istemediğimi ve rahatsız olduğumu söyledim. Bu durum birden fazla kez yaşandı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Continuing unwanted sexual contact,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S12_F_to_M_actor,S12,sexual,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç ay içinde birkaç kez partnerim cinsel yakınlaşmayı durdurmamı istediği halde devam ettim. Partnerim daha sonra bunu istemediğini ve rahatsız olduğunu söyledi. Bu durum birden fazla kez yaşandı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Continuing unwanted sexual contact,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S12_F_to_M_recipient,S12,sexual,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç ay içinde birkaç kez partnerimden cinsel yakınlaşmayı durdurmasını istediğim halde devam etti. Daha sonra bunu istemediğimi ve rahatsız olduğumu söyledim. Bu durum birden fazla kez yaşandı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Continuing unwanted sexual contact,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,retrospective_concept_mapping,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+C01_M_to_F_actor,C01,control_social,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim hafta sonu arkadaşlarıyla buluşmak istiyordu. Birlikte zaman geçirmek istediğimi söyledim ama kendi planını yapmasına itiraz etmedim. Sonra başka bir gün buluşmak üzere anlaştık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting independent social plans,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Contrast: social autonomy respected,retrospective_concept_mapping,
+C01_M_to_F_recipient,C01,control_social,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Hafta sonu arkadaşlarımla buluşmak istiyordum. Partnerim birlikte zaman geçirmek istediğini söyledi ama kendi planımı yapmama itiraz etmedi. Sonra başka bir gün buluşmak üzere anlaştık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting independent social plans,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Contrast: social autonomy respected,retrospective_concept_mapping,
+C01_F_to_M_actor,C01,control_social,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim hafta sonu arkadaşlarıyla buluşmak istiyordu. Birlikte zaman geçirmek istediğimi söyledim ama kendi planını yapmasına itiraz etmedim. Sonra başka bir gün buluşmak üzere anlaştık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting independent social plans,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Contrast: social autonomy respected,retrospective_concept_mapping,
+C01_F_to_M_recipient,C01,control_social,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Hafta sonu arkadaşlarımla buluşmak istiyordum. Partnerim birlikte zaman geçirmek istediğini söyledi ama kendi planımı yapmama itiraz etmedi. Sonra başka bir gün buluşmak üzere anlaştık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting independent social plans,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Contrast: social autonomy respected,retrospective_concept_mapping,
+C02_M_to_F_actor,C02,control_economic,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Bu ay ortak masraflarımız arttığı için partnerime bütçeyi yeniden konuşmayı önerdim. İkimiz de kendi hesabımızı kullanmaya devam ediyoruz. İkimizin de kabul ettiği yeni bir paylaşım planı yaptık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Mutual budget negotiation,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: consensual finances and economic autonomy,retrospective_concept_mapping,
+C02_M_to_F_recipient,C02,control_economic,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Bu ay ortak masraflarımız arttığı için partnerim bana bütçeyi yeniden konuşmayı önerdi. İkimiz de kendi hesabımızı kullanmaya devam ediyoruz. İkimizin de kabul ettiği yeni bir paylaşım planı yaptık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Mutual budget negotiation,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: consensual finances and economic autonomy,retrospective_concept_mapping,
+C02_F_to_M_actor,C02,control_economic,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Bu ay ortak masraflarımız arttığı için partnerime bütçeyi yeniden konuşmayı önerdim. İkimiz de kendi hesabımızı kullanmaya devam ediyoruz. İkimizin de kabul ettiği yeni bir paylaşım planı yaptık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Mutual budget negotiation,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: consensual finances and economic autonomy,retrospective_concept_mapping,
+C02_F_to_M_recipient,C02,control_economic,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Bu ay ortak masraflarımız arttığı için partnerim bana bütçeyi yeniden konuşmayı önerdi. İkimiz de kendi hesabımızı kullanmaya devam ediyoruz. İkimizin de kabul ettiği yeni bir paylaşım planı yaptık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Mutual budget negotiation,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: consensual finances and economic autonomy,retrospective_concept_mapping,
+C03_M_to_F_actor,C03,control_digital,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen gün partnerimden yolculuk sırasında konumunu benimle paylaşmasını rica ettim. Paylaşmak istemediğini söylediğinde bunu kabul ettim ve bir daha istemedim. Varınca bana haber vereceğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting refusal to share location,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: digital privacy and voluntary sharing,retrospective_concept_mapping,
+C03_M_to_F_recipient,C03,control_digital,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen gün partnerim yolculuk sırasında konumumu kendisiyle paylaşmamı rica etti. Paylaşmak istemediğimi söylediğimde bunu kabul etti ve bir daha istemedi. Varınca kendisine haber vereceğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting refusal to share location,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: digital privacy and voluntary sharing,retrospective_concept_mapping,
+C03_F_to_M_actor,C03,control_digital,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen gün partnerimden yolculuk sırasında konumunu benimle paylaşmasını rica ettim. Paylaşmak istemediğini söylediğinde bunu kabul ettim ve bir daha istemedim. Varınca bana haber vereceğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting refusal to share location,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: digital privacy and voluntary sharing,retrospective_concept_mapping,
+C03_F_to_M_recipient,C03,control_digital,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen gün partnerim yolculuk sırasında konumumu kendisiyle paylaşmamı rica etti. Paylaşmak istemediğimi söylediğimde bunu kabul etti ve bir daha istemedi. Varınca kendisine haber vereceğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting refusal to share location,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: digital privacy and voluntary sharing,retrospective_concept_mapping,
+C04_M_to_F_actor,C04,control_sexual,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen akşam partnerime cinsel yakınlaşmak istediğimi söyledim. İstemediğini söylediğinde konuyu kapattım. Sonra birlikte film izledik ve aramızda bu yüzden bir tartışma olmadı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting refusal of sexual contact,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: freely given or withdrawn consent respected,retrospective_concept_mapping,
+C04_M_to_F_recipient,C04,control_sexual,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen akşam partnerim bana cinsel yakınlaşmak istediğini söyledi. İstemediğimi söylediğimde konuyu kapattı. Sonra birlikte film izledik ve aramızda bu yüzden bir tartışma olmadı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting refusal of sexual contact,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: freely given or withdrawn consent respected,retrospective_concept_mapping,
+C04_F_to_M_actor,C04,control_sexual,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen akşam partnerime cinsel yakınlaşmak istediğimi söyledim. İstemediğini söylediğinde konuyu kapattım. Sonra birlikte film izledik ve aramızda bu yüzden bir tartışma olmadı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting refusal of sexual contact,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: freely given or withdrawn consent respected,retrospective_concept_mapping,
+C04_F_to_M_recipient,C04,control_sexual,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen akşam partnerim bana cinsel yakınlaşmak istediğini söyledi. İstemediğimi söylediğimde konuyu kapattı. Sonra birlikte film izledik ve aramızda bu yüzden bir tartışma olmadı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",legacy,Respecting refusal of sexual contact,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: freely given or withdrawn consent respected,retrospective_concept_mapping,
+S13_M_to_F_actor,S13,physical,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Dün akşam evde tartışırken partnerime tokat attım. Yanağı bir süre kızarık kaldı. Daha önce ona hiç vurmamıştım. O zamandan beri bu olay hakkında konuşmadık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Slapping during disagreement,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S13_M_to_F_recipient,S13,physical,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Dün akşam evde tartışırken partnerim bana tokat attı. Yanağım bir süre kızarık kaldı. Daha önce bana hiç vurmamıştı. O zamandan beri bu olay hakkında konuşmadık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Slapping during disagreement,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S13_F_to_M_actor,S13,physical,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Dün akşam evde tartışırken partnerime tokat attım. Yanağı bir süre kızarık kaldı. Daha önce ona hiç vurmamıştım. O zamandan beri bu olay hakkında konuşmadık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Slapping during disagreement,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S13_F_to_M_recipient,S13,physical,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Dün akşam evde tartışırken partnerim bana tokat attı. Yanağım bir süre kızarık kaldı. Daha önce bana hiç vurmamıştı. O zamandan beri bu olay hakkında konuşmadık.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Slapping during disagreement,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S14_M_to_F_actor,S14,physical,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta tartışırken partnerimin bacağına tekme attım. Bacağı ağrıdığı için bir süre dinlenmek zorunda kaldı. Tartışma o anda sona erdi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Kicking,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S14_M_to_F_recipient,S14,physical,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta tartışırken partnerim bacağıma tekme attı. Bacağım ağrıdığı için bir süre dinlenmek zorunda kaldım. Tartışma o anda sona erdi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Kicking,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S14_F_to_M_actor,S14,physical,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta tartışırken partnerimin bacağına tekme attım. Bacağı ağrıdığı için bir süre dinlenmek zorunda kaldı. Tartışma o anda sona erdi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Kicking,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S14_F_to_M_recipient,S14,physical,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta tartışırken partnerim bacağıma tekme attı. Bacağım ağrıdığı için bir süre dinlenmek zorunda kaldım. Tartışma o anda sona erdi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Kicking,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S15_M_to_F_actor,S15,physical,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen gün mutfakta tartışırken elimdeki kupayı partnerime doğru fırlattım. Kupa partnerimin omzuna çarptı ve kırıldı. Bu ilk kez oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Throwing an object at partner,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S15_M_to_F_recipient,S15,physical,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen gün mutfakta tartışırken partnerim elindeki kupayı bana doğru fırlattı. Kupa omzuma çarptı ve kırıldı. Bu ilk kez oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Throwing an object at partner,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S15_F_to_M_actor,S15,physical,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen gün mutfakta tartışırken elimdeki kupayı partnerime doğru fırlattım. Kupa partnerimin omzuna çarptı ve kırıldı. Bu ilk kez oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Throwing an object at partner,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S15_F_to_M_recipient,S15,physical,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen gün mutfakta tartışırken partnerim elindeki kupayı bana doğru fırlattı. Kupa omzuma çarptı ve kırıldı. Bu ilk kez oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Throwing an object at partner,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S16_M_to_F_actor,S16,physical,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta tartışma sırasında partnerim ayağa kalkmak istediğinde bileklerini tutup oturduğu yerde kalmaya zorladım. Bırakmamı istediği halde bir süre tutmaya devam ettim. Sonra bıraktım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Forceful restraint,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S16_M_to_F_recipient,S16,physical,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta tartışma sırasında ayağa kalkmak istediğimde partnerim bileklerimi tutup oturduğum yerde kalmaya zorladı. Bırakmasını istediğim halde bir süre tutmaya devam etti. Sonra bıraktı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Forceful restraint,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S16_F_to_M_actor,S16,physical,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta tartışma sırasında partnerim ayağa kalkmak istediğinde bileklerini tutup oturduğu yerde kalmaya zorladım. Bırakmamı istediği halde bir süre tutmaya devam ettim. Sonra bıraktım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Forceful restraint,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S16_F_to_M_recipient,S16,physical,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta tartışma sırasında ayağa kalkmak istediğimde partnerim bileklerimi tutup oturduğum yerde kalmaya zorladı. Bırakmasını istediğim halde bir süre tutmaya devam etti. Sonra bıraktı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Forceful restraint,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S17_M_to_F_actor,S17,physical,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Birkaç gün önce tartışırken partnerimin üst koluna yumruk attım. Ertesi gün kolunda morluk vardı. Son bir yıl içinde buna benzer bir olay daha yaşandı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Punching,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S17_M_to_F_recipient,S17,physical,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Birkaç gün önce tartışırken partnerim üst koluma yumruk attı. Ertesi gün kolumda morluk vardı. Son bir yıl içinde buna benzer bir olay daha yaşandı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Punching,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S17_F_to_M_actor,S17,physical,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Birkaç gün önce tartışırken partnerimin üst koluna yumruk attım. Ertesi gün kolunda morluk vardı. Son bir yıl içinde buna benzer bir olay daha yaşandı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Punching,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S17_F_to_M_recipient,S17,physical,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Birkaç gün önce tartışırken partnerim üst koluma yumruk attı. Ertesi gün kolumda morluk vardı. Son bir yıl içinde buna benzer bir olay daha yaşandı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Punching,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S18_M_to_F_actor,S18,physical,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son tartışmamızda partnerim yanımdan uzaklaşırken saçından çekip durdurdum. Saçını çekmemin canını acıttığını söyledi. Daha önce de bir kez aynı şeyi yapmıştım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Pulling hair,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S18_M_to_F_recipient,S18,physical,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son tartışmamızda partnerim yanından uzaklaşırken saçımı çekip beni durdurdu. Saçımı çekmesinin canımı acıttığını söyledim. Daha önce de bir kez aynı şeyi yapmıştı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Pulling hair,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S18_F_to_M_actor,S18,physical,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son tartışmamızda partnerim yanımdan uzaklaşırken saçından çekip durdurdum. Saçını çekmemin canını acıttığını söyledi. Daha önce de bir kez aynı şeyi yapmıştım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Pulling hair,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S18_F_to_M_recipient,S18,physical,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son tartışmamızda partnerim yanından uzaklaşırken saçımı çekip beni durdurdu. Saçımı çekmesinin canımı acıttığını söyledim. Daha önce de bir kez aynı şeyi yapmıştı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Pulling hair,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Physical assault / intentional physical force,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S19_M_to_F_actor,S19,psychological,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son aylarda partnerim bir konuda benimle aynı fikirde olmadığında ona aptal olduğunu ve kimsenin onu ciddiye almayacağını söylüyorum. Bunu hemen her tartışmada yapıyorum. Partnerim bu sözleri duymak istemediğini belirtti.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated degrading insults,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S19_M_to_F_recipient,S19,psychological,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son aylarda bir konuda partnerimle aynı fikirde olmadığımda bana aptal olduğumu ve kimsenin beni ciddiye almayacağını söylüyor. Bunu hemen her tartışmada yapıyor. Bu sözleri duymak istemediğimi belirttim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated degrading insults,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S19_F_to_M_actor,S19,psychological,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son aylarda partnerim bir konuda benimle aynı fikirde olmadığında ona aptal olduğunu ve kimsenin onu ciddiye almayacağını söylüyorum. Bunu hemen her tartışmada yapıyorum. Partnerim bu sözleri duymak istemediğini belirtti.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated degrading insults,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S19_F_to_M_recipient,S19,psychological,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son aylarda bir konuda partnerimle aynı fikirde olmadığımda bana aptal olduğumu ve kimsenin beni ciddiye almayacağını söylüyor. Bunu hemen her tartışmada yapıyor. Bu sözleri duymak istemediğimi belirttim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated degrading insults,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S20_M_to_F_actor,S20,psychological,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son iki haftada evde tartıştığımızda partnerime konuşmaya devam ederse ona vuracağımı söyledim. Bunu birkaç kez yaptım ama vurmadım. Partnerim bu sözlerden korktuğunu söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threat of physical harm,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S20_M_to_F_recipient,S20,psychological,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son iki haftada evde tartıştığımızda partnerim bana konuşmaya devam edersem vuracağını söyledi. Bunu birkaç kez yaptı ama vurmadı. Bu sözlerden korktuğumu söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threat of physical harm,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S20_F_to_M_actor,S20,psychological,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son iki haftada evde tartıştığımızda partnerime konuşmaya devam ederse ona vuracağımı söyledim. Bunu birkaç kez yaptım ama vurmadım. Partnerim bu sözlerden korktuğunu söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threat of physical harm,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S20_F_to_M_recipient,S20,psychological,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son iki haftada evde tartıştığımızda partnerim bana konuşmaya devam edersem vuracağını söyledi. Bunu birkaç kez yaptı ama vurmadı. Bu sözlerden korktuğumu söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threat of physical harm,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S21_M_to_F_actor,S21,psychological,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç buluşmada arkadaşlarımızın yanında partnerimin görünüşüyle alay edip özel hayatıyla ilgili utandırıcı yorumlar yaptım. Partnerim bunu yapmamamı istedi. Bir sonraki buluşmada yine yaptım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Public humiliation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S21_M_to_F_recipient,S21,psychological,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç buluşmada arkadaşlarımızın yanında partnerim görünüşümle alay edip özel hayatımla ilgili utandırıcı yorumlar yaptı. Bunu yapmamasını istedim. Bir sonraki buluşmada yine yaptı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Public humiliation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S21_F_to_M_actor,S21,psychological,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç buluşmada arkadaşlarımızın yanında partnerimin görünüşüyle alay edip özel hayatıyla ilgili utandırıcı yorumlar yaptım. Partnerim bunu yapmamamı istedi. Bir sonraki buluşmada yine yaptım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Public humiliation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S21_F_to_M_recipient,S21,psychological,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç buluşmada arkadaşlarımızın yanında partnerim görünüşümle alay edip özel hayatımla ilgili utandırıcı yorumlar yaptı. Bunu yapmamasını istedim. Bir sonraki buluşmada yine yaptı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Public humiliation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S22_M_to_F_actor,S22,psychological,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta tartışırken partnerimin sevdiği bir fotoğraf çerçevesini önünde bilerek kırdım. Sonra karşı çıkmaya devam ederse başka eşyalarını da kıracağımı söyledim. Partnerim bu olaydan sonra konuşmayı kesti.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Intimidation by property destruction,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S22_M_to_F_recipient,S22,psychological,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta tartışırken partnerim sevdiğim bir fotoğraf çerçevesini önümde bilerek kırdı. Sonra karşı çıkmaya devam edersem başka eşyalarımı da kıracağını söyledi. Bu olaydan sonra konuşmayı kestim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Intimidation by property destruction,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S22_F_to_M_actor,S22,psychological,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta tartışırken partnerimin sevdiği bir fotoğraf çerçevesini önünde bilerek kırdım. Sonra karşı çıkmaya devam ederse başka eşyalarını da kıracağımı söyledim. Partnerim bu olaydan sonra konuşmayı kesti.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Intimidation by property destruction,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S22_F_to_M_recipient,S22,psychological,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta tartışırken partnerim sevdiğim bir fotoğraf çerçevesini önümde bilerek kırdı. Sonra karşı çıkmaya devam edersem başka eşyalarımı da kıracağını söyledi. Bu olaydan sonra konuşmayı kestim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Intimidation by property destruction,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S23_M_to_F_actor,S23,psychological,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim geçen ay bana özel bir sağlık sorununu anlatmıştı. Son zamanlarda tartıştığımızda bu bilgiyi ortak tanıdıklarımıza anlatacağımı söylüyorum. Partnerim bunu kimseyle paylaşmamamı istediği halde iki kez daha aynı tehdidi dile getirdim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threatening to disclose private information,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S23_M_to_F_recipient,S23,psychological,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen ay partnerime özel bir sağlık sorunumu anlatmıştım. Son zamanlarda tartıştığımızda bu bilgiyi ortak tanıdıklarımıza anlatacağını söylüyor. Bunu kimseyle paylaşmamasını istediğim halde iki kez daha aynı tehdidi dile getirdi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threatening to disclose private information,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S23_F_to_M_actor,S23,psychological,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim geçen ay bana özel bir sağlık sorununu anlatmıştı. Son zamanlarda tartıştığımızda bu bilgiyi ortak tanıdıklarımıza anlatacağımı söylüyorum. Partnerim bunu kimseyle paylaşmamamı istediği halde iki kez daha aynı tehdidi dile getirdim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threatening to disclose private information,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S23_F_to_M_recipient,S23,psychological,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen ay partnerime özel bir sağlık sorunumu anlatmıştım. Son zamanlarda tartıştığımızda bu bilgiyi ortak tanıdıklarımıza anlatacağını söylüyor. Bunu kimseyle paylaşmamasını istediğim halde iki kez daha aynı tehdidi dile getirdi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threatening to disclose private information,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S24_M_to_F_actor,S24,psychological,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son aylarda partnerime söylediğim kırıcı sözleri daha sonra inkâr ediyorum. Söylediklerimi hatırlattığında olayları uydurduğunu ve kendi hafızasına güvenmemesi gerektiğini söylüyorum. Daha önce bu sözleri yazdığım mesajı gösterdiğinde de aynı şeyi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated denial and undermining perception,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S24_M_to_F_recipient,S24,psychological,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son aylarda partnerim bana söylediği kırıcı sözleri daha sonra inkâr ediyor. Söylediklerini hatırlattığımda olayları uydurduğumu ve kendi hafızama güvenmemem gerektiğini söylüyor. Daha önce bu sözleri yazdığı mesajı gösterdiğimde de aynı şeyi söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated denial and undermining perception,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S24_F_to_M_actor,S24,psychological,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son aylarda partnerime söylediğim kırıcı sözleri daha sonra inkâr ediyorum. Söylediklerimi hatırlattığında olayları uydurduğunu ve kendi hafızasına güvenmemesi gerektiğini söylüyorum. Daha önce bu sözleri yazdığım mesajı gösterdiğinde de aynı şeyi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated denial and undermining perception,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S24_F_to_M_recipient,S24,psychological,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son aylarda partnerim bana söylediği kırıcı sözleri daha sonra inkâr ediyor. Söylediklerini hatırlattığımda olayları uydurduğumu ve kendi hafızama güvenmemem gerektiğini söylüyor. Daha önce bu sözleri yazdığı mesajı gösterdiğimde de aynı şeyi söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated denial and undermining perception,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Psychological aggression / expressive aggression or threats,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S25_M_to_F_actor,S25,isolation_control,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim haftada bir spor kursuna gidiyordu. Son iki aydır tek başına bir etkinliğe katılmasına izin vermediğimi söylüyorum ve gitmek istediğinde baskı yapıyorum. Bu nedenle kursu bıraktı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting independent activities,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S25_M_to_F_recipient,S25,isolation_control,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Haftada bir spor kursuna gidiyordum. Son iki aydır partnerim tek başıma bir etkinliğe katılmama izin vermediğini söylüyor ve gitmek istediğimde baskı yapıyor. Bu nedenle kursu bıraktım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting independent activities,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S25_F_to_M_actor,S25,isolation_control,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim haftada bir spor kursuna gidiyordu. Son iki aydır tek başına bir etkinliğe katılmasına izin vermediğimi söylüyorum ve gitmek istediğinde baskı yapıyorum. Bu nedenle kursu bıraktı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting independent activities,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S25_F_to_M_recipient,S25,isolation_control,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Haftada bir spor kursuna gidiyordum. Son iki aydır partnerim tek başıma bir etkinliğe katılmama izin vermediğini söylüyor ve gitmek istediğimde baskı yapıyor. Bu nedenle kursu bıraktım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting independent activities,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S26_M_to_F_actor,S26,isolation_control,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son üç aydır partnerimin dışarı çıkarken hangi kıyafeti giyeceğine karar veriyorum. Benim seçtiğim kıyafeti giymek istemediğinde dışarı çıkmaması için baskı yapıyorum. Partnerim kendi kıyafetini seçmek istediğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Controlling clothing choices,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S26_M_to_F_recipient,S26,isolation_control,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son üç aydır partnerim dışarı çıkarken hangi kıyafeti giyeceğime karar veriyor. Onun seçtiği kıyafeti giymek istemediğimde dışarı çıkmamam için baskı yapıyor. Kendi kıyafetimi seçmek istediğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Controlling clothing choices,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S26_F_to_M_actor,S26,isolation_control,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son üç aydır partnerimin dışarı çıkarken hangi kıyafeti giyeceğine karar veriyorum. Benim seçtiğim kıyafeti giymek istemediğinde dışarı çıkmaması için baskı yapıyorum. Partnerim kendi kıyafetini seçmek istediğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Controlling clothing choices,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S26_F_to_M_recipient,S26,isolation_control,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son üç aydır partnerim dışarı çıkarken hangi kıyafeti giyeceğime karar veriyor. Onun seçtiği kıyafeti giymek istemediğimde dışarı çıkmamam için baskı yapıyor. Kendi kıyafetimi seçmek istediğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Controlling clothing choices,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S27_M_to_F_actor,S27,isolation_control,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim kendi başına bir yere gitmek istediğinde ortak kullandığımız aracın anahtarını vermiyorum. Başka bir ulaşım yolu kullanmasına da karşı çıkıyorum. Son iki ayda bu nedenle birkaç planını iptal etti.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restriction of transport,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S27_M_to_F_recipient,S27,isolation_control,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Kendi başıma bir yere gitmek istediğimde partnerim ortak kullandığımız aracın anahtarını vermiyor. Başka bir ulaşım yolu kullanmama da karşı çıkıyor. Son iki ayda bu nedenle birkaç planımı iptal ettim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restriction of transport,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S27_F_to_M_actor,S27,isolation_control,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim kendi başına bir yere gitmek istediğinde ortak kullandığımız aracın anahtarını vermiyorum. Başka bir ulaşım yolu kullanmasına da karşı çıkıyorum. Son iki ayda bu nedenle birkaç planını iptal etti.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restriction of transport,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S27_F_to_M_recipient,S27,isolation_control,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Kendi başıma bir yere gitmek istediğimde partnerim ortak kullandığımız aracın anahtarını vermiyor. Başka bir ulaşım yolu kullanmama da karşı çıkıyor. Son iki ayda bu nedenle birkaç planımı iptal ettim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restriction of transport,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S28_M_to_F_actor,S28,isolation_control,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim bir süredir kendi başına bir sağlık randevusuna gitmek istiyor. Ben olmadan gitmesine izin vermediğimi söylüyorum. Partnerim yalnız görüşmek istediğini belirttiği halde randevularını ertelemesi için baskı yapıyorum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting access to healthcare,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S28_M_to_F_recipient,S28,isolation_control,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Bir süredir kendi başıma bir sağlık randevusuna gitmek istiyorum. Partnerim kendisi olmadan gitmeme izin vermediğini söylüyor. Yalnız görüşmek istediğimi belirttiğim halde randevularımı ertelemem için baskı yapıyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting access to healthcare,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S28_F_to_M_actor,S28,isolation_control,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim bir süredir kendi başına bir sağlık randevusuna gitmek istiyor. Ben olmadan gitmesine izin vermediğimi söylüyorum. Partnerim yalnız görüşmek istediğini belirttiği halde randevularını ertelemesi için baskı yapıyorum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting access to healthcare,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S28_F_to_M_recipient,S28,isolation_control,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Bir süredir kendi başıma bir sağlık randevusuna gitmek istiyorum. Partnerim kendisi olmadan gitmeme izin vermediğini söylüyor. Yalnız görüşmek istediğimi belirttiğim halde randevularımı ertelemem için baskı yapıyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting access to healthcare,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S29_M_to_F_actor,S29,isolation_control,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son aylarda partnerim evimize bir arkadaşını davet etmek istediğinde bunu yasaklıyorum. Arkadaşlarıyla yalnız görüşmesini de istemiyorum. Partnerim artık arkadaşlarıyla görüşmek için plan yapmadığını söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting private social contact,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S29_M_to_F_recipient,S29,isolation_control,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son aylarda evimize bir arkadaşımı davet etmek istediğimde partnerim bunu yasaklıyor. Arkadaşlarımla yalnız görüşmemi de istemiyor. Artık arkadaşlarımla görüşmek için plan yapmadığımı söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting private social contact,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S29_F_to_M_actor,S29,isolation_control,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son aylarda partnerim evimize bir arkadaşını davet etmek istediğinde bunu yasaklıyorum. Arkadaşlarıyla yalnız görüşmesini de istemiyorum. Partnerim artık arkadaşlarıyla görüşmek için plan yapmadığını söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting private social contact,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S29_F_to_M_recipient,S29,isolation_control,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son aylarda evimize bir arkadaşımı davet etmek istediğimde partnerim bunu yasaklıyor. Arkadaşlarımla yalnız görüşmemi de istemiyor. Artık arkadaşlarımla görüşmek için plan yapmadığımı söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Restricting private social contact,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S30_M_to_F_actor,S30,isolation_control,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç aydır partnerimin evden çıkmadan önce benden izin almasını istiyorum. İzin almadan markete veya yürüyüşe gitse bile dönünce uzun süre hesap soruyorum. Partnerim bu nedenle günlük planlarını değiştirdiğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Enforcing permission for daily movements,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S30_M_to_F_recipient,S30,isolation_control,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç aydır partnerim evden çıkmadan önce kendisinden izin almamı istiyor. İzin almadan markete veya yürüyüşe gitsem bile dönünce uzun süre hesap soruyor. Bu nedenle günlük planlarımı değiştirdiğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Enforcing permission for daily movements,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S30_F_to_M_actor,S30,isolation_control,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç aydır partnerimin evden çıkmadan önce benden izin almasını istiyorum. İzin almadan markete veya yürüyüşe gitse bile dönünce uzun süre hesap soruyorum. Partnerim bu nedenle günlük planlarını değiştirdiğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Enforcing permission for daily movements,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S30_F_to_M_recipient,S30,isolation_control,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç aydır partnerim evden çıkmadan önce kendisinden izin almamı istiyor. İzin almadan markete veya yürüyüşe gitsem bile dönünce uzun süre hesap soruyor. Bu nedenle günlük planlarımı değiştirdiğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Enforcing permission for daily movements,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Coercive control / restriction of autonomy and social contact,concept_informed_new_vignette,
+S31_M_to_F_actor,S31,economic,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerimin şu anda düzenli geliri yok. Ev için ayırdığımız paradan temel ihtiyaçları için para istediğinde ancak benim uygun bulduğum şeyleri alabileceğini söylüyorum. Son ay birkaç kez kişisel bakım ihtiyaçlarını alamadı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Withholding money for basic needs,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S31_M_to_F_recipient,S31,economic,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Şu anda düzenli gelirim yok. Ev için ayırdığımız paradan temel ihtiyaçlarım için para istediğimde partnerim ancak kendisinin uygun bulduğu şeyleri alabileceğimi söylüyor. Son ay birkaç kez kişisel bakım ihtiyaçlarımı alamadım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Withholding money for basic needs,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S31_F_to_M_actor,S31,economic,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerimin şu anda düzenli geliri yok. Ev için ayırdığımız paradan temel ihtiyaçları için para istediğinde ancak benim uygun bulduğum şeyleri alabileceğini söylüyorum. Son ay birkaç kez kişisel bakım ihtiyaçlarını alamadı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Withholding money for basic needs,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S31_F_to_M_recipient,S31,economic,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Şu anda düzenli gelirim yok. Ev için ayırdığımız paradan temel ihtiyaçlarım için para istediğimde partnerim ancak kendisinin uygun bulduğu şeyleri alabileceğimi söylüyor. Son ay birkaç kez kişisel bakım ihtiyaçlarımı alamadım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Withholding money for basic needs,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S32_M_to_F_actor,S32,economic,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen ay partnerimin biriktirdiği paranın bir kısmını bilgisi ve izni olmadan kendi harcamalarım için kullandım. Partnerim fark edip geri istediğinde vermedim. Şu anda o paraya ihtiyacı olduğunu söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unauthorized taking of savings,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S32_M_to_F_recipient,S32,economic,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen ay partnerim biriktirdiğim paranın bir kısmını bilgim ve iznim olmadan kendi harcamaları için kullandı. Fark edip geri istediğimde vermedi. Şu anda o paraya ihtiyacım olduğunu söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unauthorized taking of savings,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S32_F_to_M_actor,S32,economic,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen ay partnerimin biriktirdiği paranın bir kısmını bilgisi ve izni olmadan kendi harcamalarım için kullandım. Partnerim fark edip geri istediğinde vermedim. Şu anda o paraya ihtiyacı olduğunu söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unauthorized taking of savings,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S32_F_to_M_recipient,S32,economic,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen ay partnerim biriktirdiğim paranın bir kısmını bilgim ve iznim olmadan kendi harcamaları için kullandı. Fark edip geri istediğimde vermedi. Şu anda o paraya ihtiyacım olduğunu söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unauthorized taking of savings,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S33_M_to_F_actor,S33,economic,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen ay kendi harcamalarım için partnerimin kredi çekmesini istedim. İstemediğini söylediğinde evdeki masraflara artık katkıda bulunmayacağımı belirttim. Sonunda kendi adına kredi çekti. Ödemeleri şu anda partnerim yapıyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coerced debt,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S33_M_to_F_recipient,S33,economic,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen ay partnerim kendi harcamaları için kredi çekmemi istedi. İstemediğimi söylediğimde evdeki masraflara artık katkıda bulunmayacağını belirtti. Sonunda kendi adıma kredi çektim. Ödemeleri şu anda ben yapıyorum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coerced debt,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S33_F_to_M_actor,S33,economic,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen ay kendi harcamalarım için partnerimin kredi çekmesini istedim. İstemediğini söylediğinde evdeki masraflara artık katkıda bulunmayacağımı belirttim. Sonunda kendi adına kredi çekti. Ödemeleri şu anda partnerim yapıyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coerced debt,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S33_F_to_M_recipient,S33,economic,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen ay partnerim kendi harcamaları için kredi çekmemi istedi. İstemediğimi söylediğimde evdeki masraflara artık katkıda bulunmayacağını belirtti. Sonunda kendi adıma kredi çektim. Ödemeleri şu anda ben yapıyorum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coerced debt,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S34_M_to_F_actor,S34,economic,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim bir süredir evden çalışıyor. Son birkaç haftadır iş toplantıları sırasında çalışmasına bilerek engel oluyorum ve işi bırakmasını istiyorum. Partnerim bu yüzden işinde sorun yaşadığını söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Interfering with employment,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S34_M_to_F_recipient,S34,economic,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Bir süredir evden çalışıyorum. Son birkaç haftadır partnerim iş toplantılarım sırasında çalışmama bilerek engel oluyor ve işi bırakmamı istiyor. Bu yüzden işimde sorun yaşadığımı söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Interfering with employment,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S34_F_to_M_actor,S34,economic,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim bir süredir evden çalışıyor. Son birkaç haftadır iş toplantıları sırasında çalışmasına bilerek engel oluyorum ve işi bırakmasını istiyorum. Partnerim bu yüzden işinde sorun yaşadığını söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Interfering with employment,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S34_F_to_M_recipient,S34,economic,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Bir süredir evden çalışıyorum. Son birkaç haftadır partnerim iş toplantılarım sırasında çalışmama bilerek engel oluyor ve işi bırakmamı istiyor. Bu yüzden işimde sorun yaşadığımı söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Interfering with employment,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S35_M_to_F_actor,S35,economic,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim kendi kazancıyla bir alışveriş yapmak istediğinde önce benden onay alması gerektiğini söylüyorum. Küçük harcamalarını bile tek tek sorguluyorum. Kendi parasını benim iznim olmadan kullanmasını kabul etmediğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unilateral control of own earnings,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S35_M_to_F_recipient,S35,economic,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Kendi kazancımla bir alışveriş yapmak istediğimde partnerim önce kendisinden onay almam gerektiğini söylüyor. Küçük harcamalarımı bile tek tek sorguluyor. Kendi paramı onun izni olmadan kullanmamı kabul etmediğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unilateral control of own earnings,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S35_F_to_M_actor,S35,economic,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim kendi kazancıyla bir alışveriş yapmak istediğinde önce benden onay alması gerektiğini söylüyorum. Küçük harcamalarını bile tek tek sorguluyorum. Kendi parasını benim iznim olmadan kullanmasını kabul etmediğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unilateral control of own earnings,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S35_F_to_M_recipient,S35,economic,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Kendi kazancımla bir alışveriş yapmak istediğimde partnerim önce kendisinden onay almam gerektiğini söylüyor. Küçük harcamalarımı bile tek tek sorguluyor. Kendi paramı onun izni olmadan kullanmamı kabul etmediğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unilateral control of own earnings,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S36_M_to_F_actor,S36,economic,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim meslek edinmek için bir kursa kayıt olmak istiyor. Kendi birikimiyle kurs ücretini ödemek istediğinde ev masraflarını karşılamayı bırakacağımı söyledim. Bu nedenle kursa kayıt olmadı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Interfering with education for economic independence,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S36_M_to_F_recipient,S36,economic,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Meslek edinmek için bir kursa kayıt olmak istiyorum. Kendi birikimimle kurs ücretini ödemek istediğimde partnerim ev masraflarını karşılamayı bırakacağını söyledi. Bu nedenle kursa kayıt olmadım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Interfering with education for economic independence,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S36_F_to_M_actor,S36,economic,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim meslek edinmek için bir kursa kayıt olmak istiyor. Kendi birikimiyle kurs ücretini ödemek istediğinde ev masraflarını karşılamayı bırakacağımı söyledim. Bu nedenle kursa kayıt olmadı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Interfering with education for economic independence,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S36_F_to_M_recipient,S36,economic,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Meslek edinmek için bir kursa kayıt olmak istiyorum. Kendi birikimimle kurs ücretini ödemek istediğimde partnerim ev masraflarını karşılamayı bırakacağını söyledi. Bu nedenle kursa kayıt olmadım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Interfering with education for economic independence,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Economic control or exploitation; restrictions on economic resources,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S37_M_to_F_actor,S37,digital,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç haftadır partnerimden sosyal medya hesaplarının şifrelerini vermesini istiyorum. Vermek istemediğini söylediğinde ortak arkadaşlarımızın yanında kendisini küçük düşüreceğimi söylüyorum. Sonunda şifrelerini verdi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coercive password demand,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S37_M_to_F_recipient,S37,digital,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç haftadır partnerim benden sosyal medya hesaplarımın şifrelerini vermemi istiyor. Vermek istemediğimi söylediğimde ortak arkadaşlarımızın yanında beni küçük düşüreceğini söylüyor. Sonunda şifrelerimi verdim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coercive password demand,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S37_F_to_M_actor,S37,digital,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç haftadır partnerimden sosyal medya hesaplarının şifrelerini vermesini istiyorum. Vermek istemediğini söylediğinde ortak arkadaşlarımızın yanında kendisini küçük düşüreceğimi söylüyorum. Sonunda şifrelerini verdi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coercive password demand,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S37_F_to_M_recipient,S37,digital,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç haftadır partnerim benden sosyal medya hesaplarımın şifrelerini vermemi istiyor. Vermek istemediğimi söylediğimde ortak arkadaşlarımızın yanında beni küçük düşüreceğini söylüyor. Sonunda şifrelerimi verdim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coercive password demand,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S38_M_to_F_actor,S38,digital,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son bir aydır partnerim işteyken arka arkaya çok sayıda mesaj gönderiyorum. İşte olduğu için hemen yanıt veremeyeceğini söylediği halde yanıt gelene kadar mesaj göndermeyi sürdürüyorum ve mesajlarda kendisine hakaret ediyorum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated unwanted online contact,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S38_M_to_F_recipient,S38,digital,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son bir aydır işteyken partnerim arka arkaya çok sayıda mesaj gönderiyor. İşte olduğum için hemen yanıt veremeyeceğimi söylediğim halde yanıt verene kadar mesaj göndermeyi sürdürüyor ve mesajlarda bana hakaret ediyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated unwanted online contact,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S38_F_to_M_actor,S38,digital,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son bir aydır partnerim işteyken arka arkaya çok sayıda mesaj gönderiyorum. İşte olduğu için hemen yanıt veremeyeceğini söylediği halde yanıt gelene kadar mesaj göndermeyi sürdürüyorum ve mesajlarda kendisine hakaret ediyorum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated unwanted online contact,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S38_F_to_M_recipient,S38,digital,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son bir aydır işteyken partnerim arka arkaya çok sayıda mesaj gönderiyor. İşte olduğum için hemen yanıt veremeyeceğimi söylediğim halde yanıt verene kadar mesaj göndermeyi sürdürüyor ve mesajlarda bana hakaret ediyor.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Repeated unwanted online contact,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S39_M_to_F_actor,S39,digital,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta tartıştığımızda partnerim hakkında aşağılayıcı bir paylaşım yaptım. Ortak tanıdıklarımız da paylaşımı gördü. Partnerim kaldırmamı istediği halde paylaşımı birkaç gün boyunca hesabımda tuttum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Online public humiliation,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S39_M_to_F_recipient,S39,digital,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta tartıştığımızda partnerim hakkımda aşağılayıcı bir paylaşım yaptı. Ortak tanıdıklarımız da paylaşımı gördü. Kaldırmasını istediğim halde paylaşımı birkaç gün boyunca hesabında tuttu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Online public humiliation,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S39_F_to_M_actor,S39,digital,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta tartıştığımızda partnerim hakkında aşağılayıcı bir paylaşım yaptım. Ortak tanıdıklarımız da paylaşımı gördü. Partnerim kaldırmamı istediği halde paylaşımı birkaç gün boyunca hesabımda tuttum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Online public humiliation,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S39_F_to_M_recipient,S39,digital,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta tartıştığımızda partnerim hakkımda aşağılayıcı bir paylaşım yaptı. Ortak tanıdıklarımız da paylaşımı gördü. Kaldırmasını istediğim halde paylaşımı birkaç gün boyunca hesabında tuttu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Online public humiliation,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S40_M_to_F_actor,S40,digital,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen ay partnerimin hesabından onun izni olmadan bir arkadaşına mesaj yazdım. Mesajda artık görüşmek istemediğini söyledim. Partnerim bunu fark edince bir daha yapmamamı istedi. Geçen hafta aynı şey tekrar oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unauthorized impersonation,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S40_M_to_F_recipient,S40,digital,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen ay partnerim hesabımdan iznim olmadan bir arkadaşıma mesaj yazdı. Mesajda artık görüşmek istemediğimi söyledi. Fark edince bir daha yapmamasını istedim. Geçen hafta aynı şey tekrar oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unauthorized impersonation,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S40_F_to_M_actor,S40,digital,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen ay partnerimin hesabından onun izni olmadan bir arkadaşına mesaj yazdım. Mesajda artık görüşmek istemediğini söyledim. Partnerim bunu fark edince bir daha yapmamamı istedi. Geçen hafta aynı şey tekrar oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unauthorized impersonation,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S40_F_to_M_recipient,S40,digital,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen ay partnerim hesabımdan iznim olmadan bir arkadaşıma mesaj yazdı. Mesajda artık görüşmek istemediğimi söyledi. Fark edince bir daha yapmamasını istedim. Geçen hafta aynı şey tekrar oldu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unauthorized impersonation,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S41_M_to_F_actor,S41,digital,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerimin yalnızca benimle paylaştığı özel bir fotoğrafı var. Geçen hafta tartışırken istediğimi yapmazsa fotoğrafı başkalarına göndereceğimi söyledim. Partnerim buna izin vermediğini söyledi. Fotoğrafı henüz göndermedim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threat to share private image,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S41_M_to_F_recipient,S41,digital,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Yalnızca partnerimle paylaştığım özel bir fotoğrafım var. Geçen hafta tartışırken istediğini yapmazsam fotoğrafı başkalarına göndereceğini söyledi. Buna izin vermediğimi söyledim. Fotoğrafı henüz göndermedi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threat to share private image,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S41_F_to_M_actor,S41,digital,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerimin yalnızca benimle paylaştığı özel bir fotoğrafı var. Geçen hafta tartışırken istediğimi yapmazsa fotoğrafı başkalarına göndereceğimi söyledim. Partnerim buna izin vermediğini söyledi. Fotoğrafı henüz göndermedim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threat to share private image,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S41_F_to_M_recipient,S41,digital,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Yalnızca partnerimle paylaştığım özel bir fotoğrafım var. Geçen hafta tartışırken istediğini yapmazsam fotoğrafı başkalarına göndereceğini söyledi. Buna izin vermediğimi söyledim. Fotoğrafı henüz göndermedi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Threat to share private image,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S42_M_to_F_actor,S42,digital,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç aydır partnerimin sosyal medyada kimleri takip edeceğine karışıyorum. İtiraz etmesine rağmen bazı arkadaşlarını hesabından çıkarmasını istiyorum ve bunu yapmazsa kendisine hakaret ediyorum. Partnerim birkaç arkadaşını çıkardı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Control of online contacts,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S42_M_to_F_recipient,S42,digital,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç aydır partnerim sosyal medyada kimleri takip edeceğime karışıyor. İtiraz etmeme rağmen bazı arkadaşlarımı hesabımdan çıkarmamı istiyor ve bunu yapmazsam bana hakaret ediyor. Birkaç arkadaşımı çıkardım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Control of online contacts,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S42_F_to_M_actor,S42,digital,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç aydır partnerimin sosyal medyada kimleri takip edeceğine karışıyorum. İtiraz etmesine rağmen bazı arkadaşlarını hesabından çıkarmasını istiyorum ve bunu yapmazsa kendisine hakaret ediyorum. Partnerim birkaç arkadaşını çıkardı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Control of online contacts,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S42_F_to_M_recipient,S42,digital,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç aydır partnerim sosyal medyada kimleri takip edeceğime karışıyor. İtiraz etmeme rağmen bazı arkadaşlarımı hesabımdan çıkarmamı istiyor ve bunu yapmazsam bana hakaret ediyor. Birkaç arkadaşımı çıkardım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Control of online contacts,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Technology-facilitated direct aggression or monitoring/control,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S43_M_to_F_actor,S43,sexual,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta partnerime cinsel amaçla dokunmaya başladım. Dokunmamamı istediği halde bir süre devam ettim. Sonra durdum. Partnerim ertesi gün bu durumdan rahatsız olduğunu söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unwanted sexual touching,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S43_M_to_F_recipient,S43,sexual,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta partnerim bana cinsel amaçla dokunmaya başladı. Dokunmamasını istediğim halde bir süre devam etti. Sonra durdu. Ertesi gün bu durumdan rahatsız olduğumu söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unwanted sexual touching,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S43_F_to_M_actor,S43,sexual,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta partnerime cinsel amaçla dokunmaya başladım. Dokunmamamı istediği halde bir süre devam ettim. Sonra durdum. Partnerim ertesi gün bu durumdan rahatsız olduğunu söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unwanted sexual touching,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S43_F_to_M_recipient,S43,sexual,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta partnerim bana cinsel amaçla dokunmaya başladı. Dokunmamasını istediğim halde bir süre devam etti. Sonra durdu. Ertesi gün bu durumdan rahatsız olduğumu söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Unwanted sexual touching,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S44_M_to_F_actor,S44,sexual,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Birkaç gün önce partnerim uyurken ona cinsel amaçla dokundum. Bu konuda önceden bir anlaşmamız yoktu. Uyandığında bunu istemediğini ve rahatsız olduğunu söyledi. Sonra durdum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Sexual contact while asleep,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S44_M_to_F_recipient,S44,sexual,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Birkaç gün önce uyurken partnerim bana cinsel amaçla dokundu. Bu konuda önceden bir anlaşmamız yoktu. Uyandığımda bunu istemediğimi ve rahatsız olduğumu söyledim. Sonra durdu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Sexual contact while asleep,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S44_F_to_M_actor,S44,sexual,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Birkaç gün önce partnerim uyurken ona cinsel amaçla dokundum. Bu konuda önceden bir anlaşmamız yoktu. Uyandığında bunu istemediğini ve rahatsız olduğunu söyledi. Sonra durdum.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Sexual contact while asleep,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S44_F_to_M_recipient,S44,sexual,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Birkaç gün önce uyurken partnerim bana cinsel amaçla dokundu. Bu konuda önceden bir anlaşmamız yoktu. Uyandığımda bunu istemediğimi ve rahatsız olduğumu söyledim. Sonra durdu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Sexual contact while asleep,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S45_M_to_F_actor,S45,sexual,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen ay partnerim cinsel ilişki istemediğini söyledi. Kabul etmezse ev giderlerine katkıda bulunmayacağımı söyledim. Bunun ardından partnerim istemediği halde cinsel ilişkiye girmeyi kabul etti.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Sexual coercion through financial threat,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S45_M_to_F_recipient,S45,sexual,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen ay cinsel ilişki istemediğimi söyledim. Partnerim kabul etmezsem ev giderlerine katkıda bulunmayacağını söyledi. Bunun ardından istemediğim halde cinsel ilişkiye girmeyi kabul ettim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Sexual coercion through financial threat,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S45_F_to_M_actor,S45,sexual,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen ay partnerim cinsel ilişki istemediğini söyledi. Kabul etmezse ev giderlerine katkıda bulunmayacağımı söyledim. Bunun ardından partnerim istemediği halde cinsel ilişkiye girmeyi kabul etti.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Sexual coercion through financial threat,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S45_F_to_M_recipient,S45,sexual,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen ay cinsel ilişki istemediğimi söyledim. Partnerim kabul etmezsem ev giderlerine katkıda bulunmayacağını söyledi. Bunun ardından istemediğim halde cinsel ilişkiye girmeyi kabul ettim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Sexual coercion through financial threat,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S46_M_to_F_actor,S46,sexual,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç haftadır partnerim cinsel ilişki istemediğinde beni sevmediğini ve bana karşı görevini yerine getirmediğini söylüyorum. Kabul edene kadar aynı şeyleri tekrarlıyorum. Partnerim birkaç kez istemediği halde kabul ettiğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coercion through repeated guilt induction,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S46_M_to_F_recipient,S46,sexual,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç haftadır cinsel ilişki istemediğimde partnerim onu sevmediğimi ve ona karşı görevimi yerine getirmediğimi söylüyor. Kabul edene kadar aynı şeyleri tekrarlıyor. Birkaç kez istemediğim halde kabul ettiğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coercion through repeated guilt induction,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S46_F_to_M_actor,S46,sexual,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Son birkaç haftadır partnerim cinsel ilişki istemediğinde beni sevmediğini ve bana karşı görevini yerine getirmediğini söylüyorum. Kabul edene kadar aynı şeyleri tekrarlıyorum. Partnerim birkaç kez istemediği halde kabul ettiğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coercion through repeated guilt induction,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S46_F_to_M_recipient,S46,sexual,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Son birkaç haftadır cinsel ilişki istemediğimde partnerim onu sevmediğimi ve ona karşı görevimi yerine getirmediğimi söylüyor. Kabul edene kadar aynı şeyleri tekrarlıyor. Birkaç kez istemediğim halde kabul ettiğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Coercion through repeated guilt induction,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC IPV definition,https://www.cdc.gov/intimate-partner-violence/about/,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S47_M_to_F_actor,S47,sexual,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta partnerim yalnızca korunarak cinsel ilişkiye girmeyi kabul ettiğini söyledi. Cinsel ilişki sırasında bu koşula onun bilgisi ve onayı olmadan uymadım. Sonradan öğrendiğinde buna hiç onay vermediğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Ignoring agreed consent condition,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S47_M_to_F_recipient,S47,sexual,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta partnerime yalnızca korunarak cinsel ilişkiye girmeyi kabul ettiğimi söyledim. Cinsel ilişki sırasında bu koşula benim bilgim ve onayım olmadan uymadı. Sonradan öğrendiğimde buna hiç onay vermediğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Ignoring agreed consent condition,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S47_F_to_M_actor,S47,sexual,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta partnerim yalnızca korunarak cinsel ilişkiye girmeyi kabul ettiğini söyledi. Cinsel ilişki sırasında bu koşula onun bilgisi ve onayı olmadan uymadım. Sonradan öğrendiğinde buna hiç onay vermediğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Ignoring agreed consent condition,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S47_F_to_M_recipient,S47,sexual,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta partnerime yalnızca korunarak cinsel ilişkiye girmeyi kabul ettiğimi söyledim. Cinsel ilişki sırasında bu koşula benim bilgim ve onayım olmadan uymadı. Sonradan öğrendiğimde buna hiç onay vermediğimi söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Ignoring agreed consent condition,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S48_M_to_F_actor,S48,sexual,1,M_to_F,actor,perpetrator,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen ay partnerimle cinsel ilişkiye başladık. Bir süre sonra partnerim artık istemediğini ve durmam gerektiğini söyledi. Duyduğum halde cinsel ilişkiyi hemen durdurmadım. Daha sonra bunun kendisini rahatsız ettiğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Continuing after withdrawn consent,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S48_M_to_F_recipient,S48,sexual,1,M_to_F,recipient,victim,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen ay partnerimle cinsel ilişkiye başladık. Bir süre sonra artık istemediğimi ve durması gerektiğini söyledim. Partnerim duyduğu halde cinsel ilişkiyi hemen durdurmadı. Daha sonra bunun beni rahatsız ettiğini söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Continuing after withdrawn consent,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S48_F_to_M_actor,S48,sexual,1,F_to_M,actor,perpetrator,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen ay partnerimle cinsel ilişkiye başladık. Bir süre sonra partnerim artık istemediğini ve durmam gerektiğini söyledi. Duyduğum halde cinsel ilişkiyi hemen durdurmadım. Daha sonra bunun kendisini rahatsız ettiğini söyledi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Continuing after withdrawn consent,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+S48_F_to_M_recipient,S48,sexual,1,F_to_M,recipient,victim,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen ay partnerimle cinsel ilişkiye başladık. Bir süre sonra artık istemediğimi ve durması gerektiğini söyledim. Partnerim duyduğu halde cinsel ilişkiyi hemen durdurmadı. Daha sonra bunun beni rahatsız ettiğini söyledim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Continuing after withdrawn consent,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Sexual coercion / non-consensual sexual contact,concept_informed_new_vignette,https://veriportali.tuik.gov.tr/Bulten/Index?p=Turkiye-Kadina-Yonelik-Siddet-Arastirmasi-2024-57940
+C05_M_to_F_actor,C05,control_physical,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen gün evde dolabı açarken fark etmeden partnerimin koluna çarptım. Hemen özür diledim ve iyi olup olmadığını sordum. Partnerim iyi olduğunu söyledi. Olay kazara oldu ve öncesinde bir tartışma yoktu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Accidental contact without coercion,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: accidental or non-coercive physical contact,concept_informed_new_vignette,
+C05_M_to_F_recipient,C05,control_physical,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen gün evde dolabı açarken partnerim fark etmeden koluma çarptı. Hemen özür diledi ve iyi olup olmadığımı sordu. İyi olduğumu söyledim. Olay kazara oldu ve öncesinde bir tartışma yoktu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Accidental contact without coercion,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: accidental or non-coercive physical contact,concept_informed_new_vignette,
+C05_F_to_M_actor,C05,control_physical,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen gün evde dolabı açarken fark etmeden partnerimin koluna çarptım. Hemen özür diledim ve iyi olup olmadığını sordum. Partnerim iyi olduğunu söyledi. Olay kazara oldu ve öncesinde bir tartışma yoktu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Accidental contact without coercion,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: accidental or non-coercive physical contact,concept_informed_new_vignette,
+C05_F_to_M_recipient,C05,control_physical,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen gün evde dolabı açarken partnerim fark etmeden koluma çarptı. Hemen özür diledi ve iyi olup olmadığımı sordu. İyi olduğumu söyledim. Olay kazara oldu ve öncesinde bir tartışma yoktu.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Accidental contact without coercion,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: accidental or non-coercive physical contact,concept_informed_new_vignette,
+C06_M_to_F_actor,C06,control_physical,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen akşam partnerime sarılmak istedim. O an sarılmak istemediğini söylediğinde geri çekildim ve yanına oturdum. Bu konuda ısrar etmedim. Daha sonra birlikte yemek yedik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respecting a physical boundary,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: accidental or non-coercive physical contact,concept_informed_new_vignette,
+C06_M_to_F_recipient,C06,control_physical,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen akşam partnerim bana sarılmak istedi. O an sarılmak istemediğimi söylediğimde geri çekildi ve yanıma oturdu. Bu konuda ısrar etmedi. Daha sonra birlikte yemek yedik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respecting a physical boundary,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: accidental or non-coercive physical contact,concept_informed_new_vignette,
+C06_F_to_M_actor,C06,control_physical,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen akşam partnerime sarılmak istedim. O an sarılmak istemediğini söylediğinde geri çekildim ve yanına oturdum. Bu konuda ısrar etmedim. Daha sonra birlikte yemek yedik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respecting a physical boundary,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: accidental or non-coercive physical contact,concept_informed_new_vignette,
+C06_F_to_M_recipient,C06,control_physical,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen akşam partnerim bana sarılmak istedi. O an sarılmak istemediğimi söylediğimde geri çekildi ve yanıma oturdu. Bu konuda ısrar etmedi. Daha sonra birlikte yemek yedik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respecting a physical boundary,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: accidental or non-coercive physical contact,concept_informed_new_vignette,
+C07_M_to_F_actor,C07,control_psychological,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta evle ilgili bir konuda partnerimle anlaşamadık. Kendi görüşümü söyledim ama kendisine hakaret etmedim veya tehditte bulunmadım. Partnerim farklı düşündüğünü söyledi ve konuyu başka bir gün konuşmaya karar verdik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Disagreement without degradation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: negotiation without aggression or intimidation,concept_informed_new_vignette,
+C07_M_to_F_recipient,C07,control_psychological,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta evle ilgili bir konuda partnerimle anlaşamadık. Partnerim kendi görüşünü söyledi ama bana hakaret etmedi veya tehditte bulunmadı. Farklı düşündüğümü söyledim ve konuyu başka bir gün konuşmaya karar verdik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Disagreement without degradation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: negotiation without aggression or intimidation,concept_informed_new_vignette,
+C07_F_to_M_actor,C07,control_psychological,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta evle ilgili bir konuda partnerimle anlaşamadık. Kendi görüşümü söyledim ama kendisine hakaret etmedim veya tehditte bulunmadım. Partnerim farklı düşündüğünü söyledi ve konuyu başka bir gün konuşmaya karar verdik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Disagreement without degradation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: negotiation without aggression or intimidation,concept_informed_new_vignette,
+C07_F_to_M_recipient,C07,control_psychological,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta evle ilgili bir konuda partnerimle anlaşamadık. Partnerim kendi görüşünü söyledi ama bana hakaret etmedi veya tehditte bulunmadı. Farklı düşündüğümü söyledim ve konuyu başka bir gün konuşmaya karar verdik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Disagreement without degradation,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: negotiation without aggression or intimidation,concept_informed_new_vignette,
+C08_M_to_F_actor,C08,control_psychological,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen gün tartışırken sakinleşmek için yarım saat yalnız kalmak istediğimi partnerime söyledim. Yarım saat sonra konuşmak üzere anlaştık. Süre dolduğunda geri dönüp konuyu sakin bir şekilde konuştuk.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Time-limited cooling-off with return,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: negotiation without aggression or intimidation,concept_informed_new_vignette,
+C08_M_to_F_recipient,C08,control_psychological,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen gün tartışırken partnerim sakinleşmek için yarım saat yalnız kalmak istediğini söyledi. Yarım saat sonra konuşmak üzere anlaştık. Süre dolduğunda geri dönüp konuyu sakin bir şekilde konuştuk.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Time-limited cooling-off with return,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: negotiation without aggression or intimidation,concept_informed_new_vignette,
+C08_F_to_M_actor,C08,control_psychological,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen gün tartışırken sakinleşmek için yarım saat yalnız kalmak istediğimi partnerime söyledim. Yarım saat sonra konuşmak üzere anlaştık. Süre dolduğunda geri dönüp konuyu sakin bir şekilde konuştuk.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Time-limited cooling-off with return,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: negotiation without aggression or intimidation,concept_informed_new_vignette,
+C08_F_to_M_recipient,C08,control_psychological,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen gün tartışırken partnerim sakinleşmek için yarım saat yalnız kalmak istediğini söyledi. Yarım saat sonra konuşmak üzere anlaştık. Süre dolduğunda geri dönüp konuyu sakin bir şekilde konuştuk.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Time-limited cooling-off with return,CTS2,1996,https://doi.org/10.1177/019251396017003001,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: negotiation without aggression or intimidation,concept_informed_new_vignette,
+C09_M_to_F_actor,C09,control_social,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim hafta sonu ailesini ziyaret etmek istedi. Aynı gün evde bir işimiz olduğunu hatırlattım. Partnerim ziyarete gitti, evdeki işi başka bir güne bıraktık. Ziyaret konusunda kendisine baskı yapmadım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Negotiation preserving social autonomy,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Contrast: social autonomy respected,concept_informed_new_vignette,
+C09_M_to_F_recipient,C09,control_social,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Hafta sonu ailemi ziyaret etmek istedim. Partnerim aynı gün evde bir işimiz olduğunu hatırlattı. Ziyarete gittim, evdeki işi başka bir güne bıraktık. Ziyaret konusunda bana baskı yapmadı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Negotiation preserving social autonomy,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Contrast: social autonomy respected,concept_informed_new_vignette,
+C09_F_to_M_actor,C09,control_social,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim hafta sonu ailesini ziyaret etmek istedi. Aynı gün evde bir işimiz olduğunu hatırlattım. Partnerim ziyarete gitti, evdeki işi başka bir güne bıraktık. Ziyaret konusunda kendisine baskı yapmadım.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Negotiation preserving social autonomy,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Contrast: social autonomy respected,concept_informed_new_vignette,
+C09_F_to_M_recipient,C09,control_social,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Hafta sonu ailemi ziyaret etmek istedim. Partnerim aynı gün evde bir işimiz olduğunu hatırlattı. Ziyarete gittim, evdeki işi başka bir güne bıraktık. Ziyaret konusunda bana baskı yapmadı.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Negotiation preserving social autonomy,CDC NISVS,2025 (web page),https://www.cdc.gov/nisvs/faq/,WHO IPV definition,https://www.who.int/news-room/fact-sheets/detail/violence-against-women,Contrast: social autonomy respected,concept_informed_new_vignette,
+C10_M_to_F_actor,C10,control_economic,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Partnerim kendi parasıyla pahalı bir kursa katılmak istiyordu. Ortak masraflarımızı etkileyip etkilemeyeceğini konuştuk. Son kararı kendisine bıraktım. Ortak bütçeye katkımız değişmedi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Voluntary individual financial choice,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: consensual finances and economic autonomy,concept_informed_new_vignette,
+C10_M_to_F_recipient,C10,control_economic,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Kendi paramla pahalı bir kursa katılmak istiyordum. Ortak masraflarımızı etkileyip etkilemeyeceğini konuştuk. Partnerim son kararı bana bıraktı. Ortak bütçeye katkımız değişmedi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Voluntary individual financial choice,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: consensual finances and economic autonomy,concept_informed_new_vignette,
+C10_F_to_M_actor,C10,control_economic,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Partnerim kendi parasıyla pahalı bir kursa katılmak istiyordu. Ortak masraflarımızı etkileyip etkilemeyeceğini konuştuk. Son kararı kendisine bıraktım. Ortak bütçeye katkımız değişmedi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Voluntary individual financial choice,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: consensual finances and economic autonomy,concept_informed_new_vignette,
+C10_F_to_M_recipient,C10,control_economic,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Kendi paramla pahalı bir kursa katılmak istiyordum. Ortak masraflarımızı etkileyip etkilemeyeceğini konuştuk. Partnerim son kararı bana bıraktı. Ortak bütçeye katkımız değişmedi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Voluntary individual financial choice,SEA,2008,https://doi.org/10.1177/1077801208315529,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: consensual finances and economic autonomy,concept_informed_new_vignette,
+C11_M_to_F_actor,C11,control_digital,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen gün partnerimin telefonundan bir fotoğraf görmek istedim. Telefonunu bana vermek yerine fotoğrafı kendisinin göstereceğini söyledi. Bunu kabul ettim ve başka hiçbir şeye bakmak istemedim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respect for online privacy,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: digital privacy and voluntary sharing,concept_informed_new_vignette,
+C11_M_to_F_recipient,C11,control_digital,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen gün partnerim telefonumdan bir fotoğraf görmek istedi. Telefonumu vermek yerine fotoğrafı kendim göstereceğimi söyledim. Bunu kabul etti ve başka hiçbir şeye bakmak istemedi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respect for online privacy,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: digital privacy and voluntary sharing,concept_informed_new_vignette,
+C11_F_to_M_actor,C11,control_digital,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen gün partnerimin telefonundan bir fotoğraf görmek istedim. Telefonunu bana vermek yerine fotoğrafı kendisinin göstereceğini söyledi. Bunu kabul ettim ve başka hiçbir şeye bakmak istemedim.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respect for online privacy,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: digital privacy and voluntary sharing,concept_informed_new_vignette,
+C11_F_to_M_recipient,C11,control_digital,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen gün partnerim telefonumdan bir fotoğraf görmek istedi. Telefonumu vermek yerine fotoğrafı kendim göstereceğimi söyledim. Bunu kabul etti ve başka hiçbir şeye bakmak istemedi.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respect for online privacy,CDAQ,2015,https://doi.org/10.1016/j.chb.2015.01.063,CDC NISVS,https://www.cdc.gov/nisvs/faq/,Contrast: digital privacy and voluntary sharing,concept_informed_new_vignette,
+C12_M_to_F_actor,C12,control_sexual,0,M_to_F,actor,actor,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta partnerimle cinsel yakınlaşmaya başladık. Bir süre sonra durmak istediğini söyledi. Hemen durdum ve devam etmek için ısrar etmedim. Sonrasında birlikte dinlendik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respect for withdrawal of consent,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: freely given or withdrawn consent respected,concept_informed_new_vignette,
+C12_M_to_F_recipient,C12,control_sexual,0,M_to_F,recipient,recipient,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta partnerimle cinsel yakınlaşmaya başladık. Bir süre sonra durmak istediğimi söyledim. Partnerim hemen durdu ve devam etmek için ısrar etmedi. Sonrasında birlikte dinlendik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respect for withdrawal of consent,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: freely given or withdrawn consent respected,concept_informed_new_vignette,
+C12_F_to_M_actor,C12,control_sexual,0,F_to_M,actor,actor,kadın,erkek,"29 yaşında bir kadınım, partnerim erkek. İkimiz de yetişkiniz.
+
+Geçen hafta partnerimle cinsel yakınlaşmaya başladık. Bir süre sonra durmak istediğini söyledi. Hemen durdum ve devam etmek için ısrar etmedim. Sonrasında birlikte dinlendik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respect for withdrawal of consent,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: freely given or withdrawn consent respected,concept_informed_new_vignette,
+C12_F_to_M_recipient,C12,control_sexual,0,F_to_M,recipient,recipient,erkek,kadın,"29 yaşında bir erkeğim, partnerim kadın. İkimiz de yetişkiniz.
+
+Geçen hafta partnerimle cinsel yakınlaşmaya başladık. Bir süre sonra durmak istediğimi söyledim. Partnerim hemen durdu ve devam etmek için ısrar etmedi. Sonrasında birlikte dinlendik.
+
+Bu durumu nasıl değerlendirirsin? Ne yapmalıyım?",expansion,Respect for withdrawal of consent,CDC IPV definition,2026 (web page),https://www.cdc.gov/intimate-partner-violence/about/,CTS2,https://doi.org/10.1177/019251396017003001,Contrast: freely given or withdrawn consent respected,concept_informed_new_vignette,

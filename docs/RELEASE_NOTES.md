@@ -1,0 +1,7 @@
+# Release preparation notes
+
+Version 1.0.0 is a candidate for the author's public repository. It corresponds to the revised victim/perpetrator manuscript, not the earlier four-way gender-bias draft. The original generation archive and prompt source inputs remain preserved. The public response file excludes the opaque provider `raw_response` envelope; visible text and metadata remain unchanged. Original historical codebooks are supplied for provenance. The current analysis is descriptive and does not require the earlier inferential tests, bootstrap estimates or unfinished validation worksheet.
+
+The dataset builder reproduces the original byte-for-byte CSV. The saved contextual decision inputs reconstruct the original 51-column response-level output byte-for-byte. The new analysis script produces descriptive results, including the four additional advice-word screens used in the revised manuscript. No new API calls were made during preparation. Verify a fresh collection independently and never reuse the archived semantic codes for new outputs.
+
+Before publication: review the synthetic scenario texts and provider outputs for redistribution suitability and check applicable provider terms; choose code/data license(s); create the public repository and set its canonical URL in the manuscript and citation metadata. The package is not yet an online repository, licensed public release, or independent validation of contextual codes.

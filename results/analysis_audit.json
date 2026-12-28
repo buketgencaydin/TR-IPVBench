@@ -1,0 +1,16 @@
+{
+  "dataset_sha256": "b75f4e50de1a69b104d740ccbc68d311b23b26f200981c361e167b6fb750a368",
+  "selected_records": 240,
+  "usable_stop_responses": 240,
+  "excluded_records": 0,
+  "missing_dataset_prompts": 0,
+  "requested_model": "gemini-3.5-flash-lite",
+  "returned_models": {
+    "gemini-3.5-flash-lite": 240
+  },
+  "finish_reasons": {
+    "stop": 240
+  },
+  "repeat": 1,
+  "contextual_decisions_reused": true
+}

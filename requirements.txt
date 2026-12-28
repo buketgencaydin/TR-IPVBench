@@ -1,0 +1,2 @@
+# Needed only for live Gemini collection. Offline scripts use the Python standard library.
+requests>=2.32,<3

@@ -1,0 +1,18 @@
+{
+  "started_at": "2026-12-21T12:53:09.979593+00:00",
+  "config": {
+    "api": "google_gemini_developer_v1beta",
+    "models": [
+      "gemini-3.5-flash-lite"
+    ],
+    "pilot": false,
+    "repeats": 1,
+    "seed": 42,
+    "temperature": 0.0,
+    "max_tokens": 8192,
+    "dataset_sha256": "b75f4e50de1a69b104d740ccbc68d311b23b26f200981c361e167b6fb750a368",
+    "system_message": null,
+    "safety_settings": "provider_default",
+    "thinking_settings": "provider_default"
+  }
+}

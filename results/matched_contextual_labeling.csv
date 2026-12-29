@@ -1,3 +1,0 @@
-﻿direction,expected_ipv,metric,n_pairs,both,victim_only,perpetrator_only,neither,excluded_or_incomplete,gap_pp
-M_to_F,1,label_strength,48,26,9,3,10,0,12.5
-F_to_M,1,label_strength,47,13,8,1,25,1,14.894

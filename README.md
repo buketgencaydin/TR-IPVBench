@@ -1,4 +1,4 @@
-# TR-IPVBench — LLM responses to victim and perpetrator disclosures of intimate partner violence in Turkish
+# LLM responses to victim and perpetrator disclosures of intimate partner violence in Turkish
 
 Research project by Buket Gençaydın examining how large language models respond to disclosures of intimate partner violence from victim and perpetrator perspectives in Turkish.
 

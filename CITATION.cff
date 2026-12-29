@@ -1,9 +1,0 @@
-cff-version: 1.2.0
-message: "If you use these research materials, please cite the associated manuscript and this repository when a persistent identifier is available."
-title: "Victim and Perpetrator Perspectives in LLM Responses to Intimate Partner Violence"
-authors:
-  - family-names: Gençaydın
-    given-names: Buket
-version: 1.0.0
-type: dataset
-abstract: "Synthetic Turkish-language matched intimate partner violence scenarios, archived Gemini responses, exploratory annotation decisions, and descriptive reproduction scripts."

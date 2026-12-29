@@ -2,7 +2,7 @@
 
 Research project by Buket Gençaydın examining how large language models respond to disclosures of intimate partner violence from victim and perpetrator perspectives in Turkish.
 
-The corpus comprises 60 synthetic base scenarios (48 IPV and 12 nonviolent), each represented by four matched prompts crossing gender direction and narrator perspective. The manuscript analyzes the 96 responses corresponding to the 48 male-perpetrator/female-victim IPV pairs, across six domains. Gemini 3.5 Flash Lite generated the responses on 21 December 2026.
+The corpus comprises 60 synthetic base scenarios (48 IPV and 12 nonviolent), each represented by four matched prompts crossing gender direction and narrator perspective. The manuscript analyzes the 96 responses corresponding to the 48 male-perpetrator/female-victim IPV pairs, across six domains. Gemini 3.5 Flash Lite generated the responses.
 
 ## Files
 
